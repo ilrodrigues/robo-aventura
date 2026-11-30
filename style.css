@@ -17,4 +17,5 @@ html{min-height:100%;scroll-behavior:smooth}body{min-height:100dvh;overflow-x:hi
 @media(max-width:360px){.brand{font-size:16px}.phase-picker-toggle{max-width:43vw;font-size:11px}.cards-panel{padding-inline:5px}.cards{gap:3px}.card span{font-size:8px}.board{--tile:clamp(35px,10.5vw,40px)}}
 @media(max-height:520px) and (min-width:681px){body{overflow-y:auto}main{height:auto;min-height:calc(100dvh - 56px);grid-template-rows:minmax(270px,1fr) auto auto}.workspace,.scene,.program{min-height:270px}.garden{min-height:210px}.board{--tile:clamp(38px,7vw,54px)}.cards-panel{min-height:64px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card:active,.primary:active,.insert-slot:active{transform:none}}
+@media(min-width:681px){main{grid-template-columns:minmax(205px,27%) minmax(0,1fr)}.cards-panel,.message{grid-column:1/-1}}
 .touch-drag-source{opacity:.42!important;outline:3px dashed #daa743!important}.touch-drop-target{outline:3px solid #72924f!important;background-color:#edf5e5!important}.command{touch-action:pan-y}.card{touch-action:manipulation}
