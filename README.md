@@ -1,8 +1,10 @@
 # Robô Aventura
 
-Abra `index.html` no navegador para jogar. Não precisa instalar dependências.
+Abra `dist/index.html` no navegador para jogar. Não precisa instalar dependências.
 
-A criança arrasta ou clica nas cartas e monta seu algoritmo no painel esquerdo. As setas indicam direções fixas na tela. Cada comando percorre uma casa. O botão X exclui um comando; também é possível reorganizar a lista por arraste.
+A criança toca ou arrasta nas cartas para montar seu algoritmo. As setas indicam direções fixas na tela. Cada comando percorre uma casa. O botão X exclui um comando. Para reordenar por toque, selecione um comando e toque noutro comando ou numa posição indicada; Escape cancela a seleção. Arrastar continua disponível com mouse e caneta.
+
+A interface compacta adapta os painéis à tela: em monitores, código e tabuleiro ficam lado a lado, com as cartas numa faixa inferior; em celulares, o tabuleiro vem primeiro, seguido pelo código e pelas cartas. A lista longa rola dentro do próprio painel, mantendo os controles de execução próximos. Em telas baixas ou com ampliação, a página pode rolar para preservar a leitura.
 
 ## Aventuras
 
@@ -20,10 +22,10 @@ Após uma conclusão, há dois segundos para observar o trajeto e uma faixa de c
 
 ## Desenvolvimento e publicação
 
-O jogo usa HTML, CSS e JavaScript, sem instalação ou etapa de compilação. A pasta publicável é a raiz deste repositório; mantenha `index.html`, `style.css` e `game.js` juntos. Os caminhos dos arquivos são relativos, compatíveis com hospedagem em subpastas.
+O jogo usa HTML, CSS e JavaScript, sem instalação ou etapa de compilação. A pasta publicável é `dist/`; mantenha `index.html`, `style.css` e `game.js` juntos. Os caminhos dos arquivos são relativos, compatíveis com hospedagem em subpastas.
 
-Para verificar a lógica com Node.js, execute `node check.cjs`. Os testes abrangem os tempos de conclusão, avanço para o ateliê, colisões, geração de jardins e cancelamento de ações pendentes.
+Para verificar a lógica com Node.js, execute `node check.cjs`. Os testes abrangem os tempos de conclusão, avanço de fase, colisões, geração de jardins e inclusão, exclusão e reorganização dos comandos.
 
-Para uma prévia HTTP local, execute na pasta do projeto: `python -m http.server 5173 --bind 127.0.0.1` e abra http://127.0.0.1:5173.
+Para uma prévia HTTP local, execute na pasta `dist`: `python -m http.server 5173 --bind 127.0.0.1` e abra http://127.0.0.1:5173.
 
 O jogo não exige cadastro nem serviços externos para a lógica. As fontes do Google são opcionais, com substitutas locais. Conquistas e desenhos duram apenas durante a sessão.
